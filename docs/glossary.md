@@ -29,7 +29,7 @@ A Football Outsiders metric measuring NFL team efficiency on a per-play basis, a
 The average outcome per bet if you made the same bet infinite times. Positive EV (+EV) means you expect to profit over a large sample. Every bet in this system requires EV above the threshold to qualify.
 
 **Edge**
-The gap between your estimated probability of winning and the market's implied probability (after vig removal). Edge = Your P(win) − Market P(win). Positive edge means the market is underpricing your side.
+The gap between your estimated probability of winning and the break-even probability of the price you take (1 / decimal odds, vig included). Edge = Your P(win) − Break-even P. At -110 the bar is 52.4%, not the 50% vig-free figure — measuring against the vig-free number overstates every edge. The system's thresholds are stated as EV% (= Edge × decimal odds).
 
 **FIP (Fielding Independent Pitching)**
 A baseball metric that strips out defense and luck, measuring only outcomes pitchers directly control: strikeouts, walks, and home runs. More predictive than ERA. Used in the MLB skill file.
@@ -74,7 +74,7 @@ Betting on the combined score of both teams. The book sets a number (e.g., 47.5 
 The standard measurement for bet sizing. In this system, 1 unit = 2% of bankroll. All bet recommendations are expressed in units so the system works at any bankroll size.
 
 **Vig-Removed Probability**
-The market's true implied win probability after stripping out the sportsbook's margin. If both sides are -110, the vig-removed probability for each side is 50%, not 52.38%.
+The market's true implied win probability after stripping out the sportsbook's margin. If both sides are -110, the vig-removed probability for each side is 50%, not 52.38%. This is the market's fair estimate — the starting point you adjust — not the bar a bet must clear (that is the break-even probability, 52.38% at -110).
 
 **xFIP (Expected FIP)**
 Like FIP, but also normalizes home run rate to league average, since home runs on balls in play have a luck component. The most stable single-season ERA estimator available. Used in the MLB skill file.

@@ -25,7 +25,7 @@ Reasoning:
 Bills opened -3 and have moved to -3.5 despite 64% public on the Jets — textbook
 reverse line movement pointing to sharp action on Buffalo. Josh Allen is healthy
 (full practice Wednesday and Thursday), while the Jets' WR2 is doubtful with a hamstring.
-My model has Buffalo at 58.2% implied vs the market's 53.1% after vig removal.
+My model has Buffalo covering 54.9% vs the 52.4% break-even at -110 (+2.5 pts, +4.8% EV).
 
 Closing target: Bills -4.5 (expect more sharp action as game approaches)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
