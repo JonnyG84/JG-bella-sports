@@ -93,9 +93,11 @@ CURRENT LINE:     [line + odds at best book]
 OPENING LINE:     [opening]
 MOVEMENT:         [direction + what it signals]
 
+FAIR P(WIN):      [X]% (vig-removed — starting point)
 MY P(WIN):        [X]%
-MARKET P(WIN):    [X]% (vig-removed)
-EDGE:             [+/- X]%
+BREAK-EVEN P:     [X]% (1 / decimal odds of the price taken)
+EDGE:             [+/- X] pts (my P − break-even P)
+EV%:              [+/- X]%
 
 INJURY IMPACT:    [key notes or "none significant"]
 SITUATIONAL:      [key notes or "clean"]

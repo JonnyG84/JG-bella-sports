@@ -110,13 +110,15 @@ Monthly growth (20 bets, 4-6 qualifying per week):
 
 At $2,000 bankroll ($40/unit):
 
-| Edge | Decimal Odds | Full Kelly | Quarter Kelly | Units |
+Full Kelly = EV% / (decimal odds − 1). The first column is EV%, not the probability edge.
+
+| EV% | Decimal Odds | Full Kelly | Quarter Kelly | Units |
 |------|-------------|------------|---------------|-------|
 | 2%   | 1.909 (-110) | 2.2%      | 0.55% = $11  | 0.3   |
 | 3%   | 1.909 (-110) | 3.3%      | 0.83% = $17  | 0.4   |
 | 5%   | 1.909 (-110) | 5.5%      | 1.4% = $28   | 0.7   |
 | 8%   | 1.909 (-110) | 8.8%      | 2.2% = $44   | 1.1   |
-| 4%   | 2.400 (+140) | 6.3%      | 1.6% = $32   | 0.8   |
-| 6%   | 2.400 (+140) | 9.4%      | 2.4% = $48   | 1.2   |
+| 4%   | 2.400 (+140) | 2.9%      | 0.71% = $14  | 0.4   |
+| 6%   | 2.400 (+140) | 4.3%      | 1.07% = $21  | 0.5   |
 
 In practice, the Tier system (A/B/C) in the bankroll skill file caps stakes at sensible levels without needing to calculate Kelly for every single bet. Use Kelly as a sanity check and the Tier caps as your operating system.

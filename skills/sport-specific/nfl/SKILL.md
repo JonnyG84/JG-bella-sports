@@ -7,16 +7,22 @@
 ## Key edge sources in NFL betting
 
 ### 1. Quarterback injuries (highest impact in sports)
-- Starting QB out → reduce team to -15 to -20 points depending on backup quality
-- Backup quality tiers:
-  - Proven starter: -5 to -8 points
-  - Career backup with starts: -10 to -13 points
-  - Practice squad call-up: -18 to -22 points
+All adjustments in this file are **points of spread**, not percentage points of probability. Convert to probability with the edge-detection skill ("Converting a line change to probability").
+
+- Starting QB out → adjust by the **gap between the starter and his replacement**, usually 1 to 7 points:
+  - Elite starter → backup: -5 to -7 points
+  - Average starter → backup: -2.5 to -4 points
+  - Below-average starter → backup: -0.5 to -2 points
+  - Backup is a proven starter: subtract about 1 to 2 points from the gap above
+  - Practice-squad / rookie call-up with no starts: add about 1 to 2 points to the gap
+  - Only true superstars are worth more than ~7. If your number is bigger, recheck it.
 - **Always confirm QB status** before betting any NFL game
+- **Check whether the line already moved** on the news; only the unpriced part is edge
 
 ### 2. Offensive line integrity
 - OL is underweighted by public; sharps attack it heavily
-- Missing 2+ OL starters against elite pass rushers → -3 to -5 points
+- Each OL starter out → -0.5 to -1 point; up to -1.5 each against an elite pass rush
+  (2+ starters out vs a top pass rush → roughly -2 to -3 points total)
 - Check: starting RT/LT/LG matchup vs opponent's top pass rusher
 
 ### 3. Divisional game reduction

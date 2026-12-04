@@ -168,10 +168,11 @@ Reasoning: Wrigley day game, wind blowing out 12mph to left-center. Both starter
 Every bet goes through this filter before Claude will recommend it:
 
 ```
-1. Find the true line (best available across books, no vig)
-2. Calculate implied probability from your model
-3. Compare: if your P(win) > market P(win) + 2% threshold → edge exists
-4. Apply Kelly: stake = (edge × bankroll) / odds
+1. Find the best available price across books; strip the vig to get the fair probability
+2. Adjust the fair probability with your model to get your P(win)
+3. EV% = your P(win) × decimal odds − 1 (against the price you take, vig included);
+   if EV% ≥ 2% threshold → edge exists
+4. Apply Kelly: stake = (EV% × bankroll) / (decimal odds − 1)
 5. Reality-check against sport-specific context (Layer 4)
 6. Run anti-bias checklist (Layer 5)
 7. Output or discard

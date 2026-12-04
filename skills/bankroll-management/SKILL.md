@@ -35,19 +35,24 @@ Kelly gives the mathematically optimal fraction of bankroll to bet to maximize l
 ### Full Kelly formula
 
 ```
-Kelly % = (Edge × (1 + Win odds)) / Win odds
+Kelly % = (b × p − q) / b   =   EV% / b
 
 Where:
-  Edge = your P(win) − market P(win) [after vig]
-  Win odds = decimal odds − 1
+  p  = your P(win)
+  q  = 1 − p
+  b  = decimal odds − 1   (net payout per $1)
+  EV% = p × decimal odds − 1   (from the edge-detection skill)
 
 Example:
-  Your P(win): 57%  |  Market P(win): 52.4%  |  Edge: 4.6% = 0.046
-  Decimal odds: 1.909 (from -110)
-  Win odds: 0.909
+  Bet at -110 → decimal 1.909, b = 0.909, Break-even P = 52.4%
+  Your P(win): 57%  |  EV = 0.57 × 1.909 − 1 = 8.8%
   
-  Kelly % = (0.046 × 1.909) / 0.909 = 0.0879 / 0.909 = 9.67%
+  Kelly % = (0.909 × 0.57 − 0.43) / 0.909
+          = (0.518 − 0.430) / 0.909
+          = 0.088 / 0.909 = 9.7%
 ```
+
+**Use the price you actually take.** Kelly is built from YOUR odds (vig included). Never plug in an edge measured against the vig-free Fair P — at -110 that overstates the stake by roughly half again or more.
 
 ### Fractional Kelly (what you actually use)
 
@@ -57,9 +62,9 @@ Full Kelly is mathematically optimal only if your probability estimate is perfec
 Fractional Kelly stake = Full Kelly × 0.25
   
 Example continued:
-  Full Kelly: 9.67% of bankroll
-  Quarter Kelly: 9.67% × 0.25 = 2.42% of bankroll
-  At $2,000 bankroll: $48.40 stake ≈ 1.2 units
+  Full Kelly: 9.7% of bankroll
+  Quarter Kelly: 9.7% × 0.25 = 2.4% of bankroll
+  At $2,000 bankroll: $48.50 stake ≈ 1.2 units
 ```
 
 ### Converting Kelly to units

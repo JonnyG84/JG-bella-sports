@@ -36,10 +36,13 @@ Use web search to fetch:
 
 ### Step 2 — Edge scan
 For each game:
-1. Remove the vig from market odds to find implied probability
-2. Apply your model (see edge-detection skill) to estimate true probability
-3. If true P(win) > implied P(win) + [EDGE THRESHOLD], flag as a candidate
-4. Check line movement: is sharp money aligned? (reverse line movement = buy signal)
+1. Remove the vig from market odds to find the fair (vig-free) probability — your starting point
+2. Apply your model (see edge-detection skill) to adjust it into your P(win)
+3. Compute EV% = your P(win) × decimal odds of the best available price − 1
+   (equivalently, compare your P(win) to the break-even P = 1 / decimal odds, vig included —
+   never to the vig-free fair P)
+4. If EV% ≥ [EDGE THRESHOLD], flag as a candidate
+5. Check line movement: is sharp money aligned? (reverse line movement = buy signal)
 
 ### Step 3 — Sport context filter
 Apply the relevant sport-specific skill to each candidate:
@@ -57,7 +60,8 @@ Run every candidate through the anti-bias checklist:
 ### Step 5 — Size the bets (Kelly)
 For each passing candidate:
 ```
-Kelly stake = (edge_decimal × bankroll) / (decimal_odds - 1)
+Kelly stake = (EV_decimal × bankroll) / (decimal_odds - 1)
+  where EV_decimal = your P(win) × decimal_odds − 1   (e.g. 0.088, not 8.8)
 Fractional Kelly = Kelly stake × [KELLY FRACTION]
 Units = Fractional Kelly / [UNIT SIZE]
 Cap at [MAX UNITS PER BET]
