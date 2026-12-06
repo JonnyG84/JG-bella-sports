@@ -25,39 +25,38 @@ All adjustments in this file are **points of spread**, not percentage points of 
   (2+ starters out vs a top pass rush → roughly -2 to -3 points total)
 - Check: starting RT/LT/LG matchup vs opponent's top pass rusher
 
-### 3. Divisional game reduction
-- Familiarity reduces betting edges; reduce spread by 20-25%
-- Example: 6-point favorite in a non-division game → treat as 4.5–5 in division
-- Second matchup in same season (rematches): reduce further — defense has game film
+### 3. Situational spots: tested, and the closing line already prices them
 
-### 4. Situational spots
-Identify these before every game:
+Every spot below was backtested against the closing spread on all 7,147 NFL regular-season games from 1999 through Week 13 of 2026 (`bella-sports-betting`, `reports/20261206_nfl_situational_rules.md`). You need 52.4% to break even at -110. **None of these clears it. Don't move a number for any of them, and never let one be the reason for a bet.**
 
-**Trap game:**
-- Team coming off huge win against elite opponent
-- Facing a clearly inferior but trappy opponent
-- Next week: another elite opponent (look-ahead risk)
-- Lean: against the trap team (especially if heavy favorite)
+| Spot | Old rule | Cover % vs close | Read |
+|---|---|---|---|
+| Off a bye | +1.5 to +2.5 pts | 50.7% (742 games); 48.6% since 2013 | No edge |
+| Divisional game | Cut spread 20-25% | Dog 52.0% (2,669); 49.3% on 6+ lines since 2013 | Below the vig. Don't cut |
+| Divisional rematch | Cut further | Dog 51.1% (1,323) | No edge |
+| Div dog won last 3 meetings | Red flag, don't fade | 47.5% then 61.3% across eras (191) | Unstable. Ignore |
+| Revenge (lost last meeting by 14+) | Slight edge | 51.0% (1,208) | No edge |
+| Trap / look-ahead | Fade the trap favorite | Fading went **43.8%** (137); looser version 52.6% | Wrong way. Don't fade |
+| Team's primetime ATS record | Fade poor primetime teams | 51.4% fading, 50.0% backing | Past primetime record doesn't predict |
+| Primetime underdog | Public loves primetime favs | 49.5% (1,067) | No edge |
 
-**Revenge spot:**
-- Team facing a team that beat them badly last season or earlier this year
-- Especially if a key player was injured in that game
-- Lean: slight favor to revenge team
+It's fine to *mention* a spot as context. It doesn't count toward edge, confidence or units.
 
-**Primetime spots:**
-- Teams with poor primetime records (MNF/SNF/TNF)
-- Some teams consistently underperform under lights — check historical record
-- Short-week games (Thursday Night Football): rest and injury impacts amplified
+Still worth checking because it's market-aware rather than a trend: **Thursday short week plus a key injury.** Treat it as an injury question (sections 1-2) and only count what the line hasn't already moved.
 
-**Bye week advantage:**
-- Team coming off bye: +1.5 to +2.5 points on spread
-- Team playing team coming off bye: slight disadvantage
+### 4. Rest and travel
+Bye-week rest is priced (see the table above). Don't add points for it.
 
 ### 5. Weather (totals only)
-- Wind > 15mph: reduce total by 1.5–2.5 points; lean under
-- Precipitation: -0.5 to -1.0 on total
-- Cold temps below 25°F: reduce total by 1–1.5 points
-- Dome teams playing outdoors in bad weather: additional -2 to -3 points
+Tested the same way, against the closing total:
+
+- **Wind 15+ mph (outdoors): lean under. This is the one tested edge.** 56.2% unders over 642 games, +7.3% ROI at -110. It's positive in every five-year block since 1999 and gets stronger with more wind (53.9% at 10-14 mph, 58.8% at 18+).
+  - The close already drops in wind. It just under-adjusts, by about **1.3 points** on average. Compare to the *current* total, and don't cut the total again by 1.5-2.5 on top of a line that already moved for the forecast.
+  - The backtest used measured game-time wind. You're betting a forecast, so the real edge is a bit smaller. Bet it late when you can, and recheck the forecast within a few hours of kickoff.
+  - Only 58 games since 2022, so log every wind under and keep grading it.
+- **Cold (25°F or colder): no edge.** 47.6% unders (126 games). Don't cut the total for cold alone.
+- **Dome team outdoors in wind or cold: not significant.** 53.6% (211 games). At most it's a tiebreaker on a wind under, never a reason by itself.
+- **Precipitation:** not tested (no data). Untested, so it doesn't count as edge.
 
 ### 6. DVOA context
 - Reference Football Outsiders DVOA (Defense-adjusted Value Over Average)
@@ -71,9 +70,12 @@ Identify these before every game:
 - Search: `[team] pace of play [current season]`
 
 ### 8. Public bias patterns
-- Public loves: favorites, home teams, overs, prime time games, winning teams
-- Books shade lines 0.5–1 point to account for public bias on heavily bet games
-- Contrarian value exists when 70%+ public on one side and line doesn't move toward them
+Tested against the close. Fading the public's favorite spots doesn't pay:
+
+- Home teams cover 48.8%, so they're slightly overpriced, but fading them (51.2%) still loses to the vig
+- Dogs of 7+ ("fade the public darling"): 51.7%, -1.4% ROI
+- Primetime unders ("public loves overs"): 52.1%, -0.6% ROI
+- Contrarian at 70%+ public: **untested.** There's no historical splits data, and live splits sources contradict each other. Use a sharp book's price (Pinnacle or Circa) as the read on sharp money instead of ticket %. Never bet a fade on public % alone (see the anti-bias checklist).
 
 ---
 
@@ -81,11 +83,11 @@ Identify these before every game:
 
 ```
 ❌ QB status not confirmed by Thursday (for Sunday games) — wait or pass
-❌ Heavy public underdog + line moving against you (double public play)
-❌ Revenge spot for the team you're picking against (they have motivation)
-❌ Team on short week with injury to key skill position
-❌ Divisional game where underdog has won last 3 meetings
+❌ The line already moved toward your side on the news — your "edge" may be
+   the move counted twice (Week 11 2026: 0-4 siding with big completed moves)
 ❌ Total hasn't moved despite major injury news — sharp books disagree
+❌ Your only reason is a situational spot (trap, revenge, bye, primetime,
+   divisional) — all tested at no edge vs the closing line
 ```
 
 ---
@@ -95,11 +97,9 @@ Identify these before every game:
 | Situation | Preferred bet type |
 |---|---|
 | Key injury news dropped today | Spread or ML (adjusts fastest) |
-| Strong weather forecast | Total (over/under), lean under |
-| Divisional game, close line | ML on underdog (reduce spread risk) |
+| Wind 15+ mph forecast (outdoors) | Total, lean under (the one tested edge) |
 | Blowout candidate (elite vs cellar) | First half spread (reduces garbage time noise) |
 | High-total game | First half over (prevents late game script affects) |
-| Public darling | Fade via ATS underdog |
 
 ---
 

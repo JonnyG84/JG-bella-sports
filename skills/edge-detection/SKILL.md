@@ -169,10 +169,13 @@ Travel fatigue:
   3+ time zone shift: -1.5 to -2.5 points
 
 Divisional games:
-  Reduce spread by 20-25% (familiarity reduces edge for favorites)
+  NFL: no adjustment. Tested against the close (1999-2026), divisional dogs
+  cover 52.0%, below the 52.4% break-even. Other sports: untested, no adjustment.
 
 Weather (totals, outdoor only):
-  Wind > 20mph blowing in: -1.5 to -2.5 on total
+  NFL wind 15+ mph: lean under. The close under-adjusts by ~1.3 pts on average
+    (56.2% unders, 642 games). Compare to the current total; don't cut it again.
+  Baseball wind blowing in > 20mph: -1.5 to -2.5 on total (untested)
   Precipitation: -0.5 to -1 on total
 ```
 
