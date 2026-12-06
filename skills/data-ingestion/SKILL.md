@@ -107,7 +107,7 @@ Extract:
 ```
 < 8 mph:  negligible impact
 8-15 mph: slight lean against total (especially blowing in)
-15-20 mph: meaningful lean under on totals
+15-20 mph: meaningful lean under on totals (NFL: tested, 56% unders vs the close)
 > 20 mph: strong under lean, especially in baseball
 Blowing in from CF: strongest suppression signal
 ```
